@@ -1,0 +1,15 @@
+{
+  "pluginmetadataversion": 2,
+  "name": "TunnelVX VM",
+  "type": ["architecture", "binaryview"],
+  "api": ["python3"],
+  "description": "Architecture, calling convention, platform and loader for TunnelVX (VZLoader) 'CRIP' bytecode modules.",
+  "longdescription": "Disassembles, lifts and decompiles the custom bytecode streamed to the TunnelVX backdoor's VM, as documented by MalwareTech (Dec 2026).",
+  "license": {"name": "MIT", "text": ""},
+  "platforms": ["Darwin", "Linux", "Windows"],
+  "installinstructions": {"Darwin": "", "Linux": "", "Windows": ""},
+  "dependencies": {},
+  "version": "0.1.0",
+  "author": "",
+  "minimumbinaryninjaversion": 6000
+}
