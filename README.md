@@ -1,5 +1,10 @@
 # TunnelVX VM for Binary Ninja
 
+> [!WARNING]
+> **This project is 100% vibe coded.** Every line was written by an AI with no
+> line-by-line human review. Expect bugs and wrong guesses about the format, and
+> check its output against the original sample before you rely on it.
+
 Architecture, calling convention, platform and BinaryView for the custom bytecode
 ("CRIP" modules) executed by the TunnelVX / VZLoader backdoor, as described in
 [MalwareTech's write-up](https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html).
